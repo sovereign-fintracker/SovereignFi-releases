@@ -18,7 +18,7 @@ SovereignFi is a personal finance app that keeps your money data on your own dev
 
 <br>
 
-**Android** (Android 7.0 or newer). The newest build is always at the top of [Releases](https://github.com/sovereign-fintracker/SovereignFi-releases/releases); look under **Assets** for the `SovereignFi-beta-<version>-<code>.apk` file.
+**Android** (Android 7.0 or newer). The newest build is always at the top of [Releases](https://github.com/sovereign-fintracker/SovereignFi-releases/releases); download **`SovereignFi-beta-1.0.6-7.apk`** from the **Assets** list. Open it, allow **Install unknown apps** if Android asks, and tap **Install**. If you already have SovereignFi it installs over the top and keeps your data.
 
 <table>
 <tr>
@@ -60,26 +60,41 @@ Web and Windows clients are in development and are not published as downloads ye
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-new-dark.svg"><img alt="What's new in beta-1.0.6" src="assets/banner-new-light.svg" width="960"></picture></h3>
 
-beta-1.0.6 is the next release and is not published yet. This is what is in it so far.
+A big one: a redesigned Settings, a rebuilt Backup page, new money tools (spending pace, spending forecast, products, templates) and a lot of polish. It also brings redesigned bottom sheets across the app, goal type and priority choosers, and Credit Health with real credit-card artwork in Accounts.
 
 <table>
 <tr>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-1-dark.svg"><img alt="New: Credit Health, now a page in the Accounts summary pager" src="assets/new-1-light.svg" width="460"></picture></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-2-dark.svg"><img alt="New: one donut chart shared by Accounts and History" src="assets/new-2-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-1-dark.svg"><img alt="New: Settings with a profile card, search, quick settings and 8 categories" src="assets/new-1-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-2-dark.svg"><img alt="New: Backup rebuilt with Drive visible folder and per-destination schedule" src="assets/new-2-light.svg" width="460"></picture></td>
 </tr>
 <tr>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-3-dark.svg"><img alt="New: custom tabs in Personalization" src="assets/new-3-light.svg" width="460"></picture></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-4-dark.svg"><img alt="New: real card artwork with 22 issuer styles" src="assets/new-4-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-3-dark.svg"><img alt="New: live backup progress that keeps running if the app is closed" src="assets/new-3-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-4-dark.svg"><img alt="New: Spending pace daily and weekly allowance" src="assets/new-4-light.svg" width="460"></picture></td>
 </tr>
 <tr>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-5-dark.svg"><img alt="New: redesigned Add Account sheet with card scan" src="assets/new-5-light.svg" width="460"></picture></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-6-dark.svg"><img alt="New: Wear OS Budgets and Bills glances" src="assets/new-6-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-5-dark.svg"><img alt="New: Spending forecast tab, widget and heads-ups" src="assets/new-5-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-6-dark.svg"><img alt="New: Products with depreciation and reminders" src="assets/new-6-light.svg" width="460"></picture></td>
 </tr>
 <tr>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-7-dark.svg"><img alt="Fix: AI chat message box no longer hidden by the keyboard" src="assets/new-7-light.svg" width="460"></picture></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-8-dark.svg"><img alt="Fix: bank SMS and notification detection" src="assets/new-8-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-7-dark.svg"><img alt="New: Templates page" src="assets/new-7-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-8-dark.svg"><img alt="New: Wear OS redesign and reliable sync" src="assets/new-8-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-9-dark.svg"><img alt="New: Profile picture styles, 15 shapes and 7 ring styles" src="assets/new-9-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-10-dark.svg"><img alt="New: Gmail linking with consent and account chooser" src="assets/new-10-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-11-dark.svg"><img alt="Fix: credit card payments handled as transfers" src="assets/new-11-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-12-dark.svg"><img alt="Fix: notification icons, clipped buttons and card refunds" src="assets/new-12-light.svg" width="460"></picture></td>
 </tr>
 </table>
+
+**Known issues in beta-1.0.6**
+
+- Gmail statement import still shows Google's "unverified app" warning while our verification is under review. It works for up to 100 people.
+- Spending pace and Products settings stay on this device (no cloud sync yet).
+- If you used Drive backup before, reconnect it once to allow the new visible folder.
+- Some new screens have only been checked in tests so far. Please report anything that looks off.
 
 <br>
 
@@ -97,6 +112,10 @@ beta-1.0.6 is the next release and is not published yet. This is what is in it s
 <tr>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-groups-dark.svg"><img alt="Groups and Trips" src="assets/card-groups-light.svg" width="460"></picture></td>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-insights-dark.svg"><img alt="Smart insights and forecast" src="assets/card-insights-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-products-dark.svg"><img alt="Products" src="assets/card-products-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-templates-dark.svg"><img alt="Templates" src="assets/card-templates-light.svg" width="460"></picture></td>
 </tr>
 <tr>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-backup-dark.svg"><img alt="Backup: Drive, Telegram, Phone" src="assets/card-backup-light.svg" width="460"></picture></td>
@@ -215,7 +234,7 @@ When a newer version is published, the app shows an **Update available** sheet w
 
 <br>
 
-Open **Settings, Backups and Recovery**. Choose where backups go (a folder on your phone, Google Drive or Telegram), set a backup password, and choose how often to back up and how many to keep. You can also back up on demand. Restore, share or delete any backup from the list in the same screen. Keep the password safe: without it a backup cannot be restored.
+Open **Settings, Data and Backup, Backups and Recovery**. Google Drive, this phone and Telegram each have their own card, schedule and history. Set a backup password, choose how often to back up and how many to keep, or back up on demand. Drive backups go to a visible **SovereignFi Backups** folder in your Drive (if you used Drive backup before, reconnect it once). Backups keep running if you close the app. Restore, share or delete any backup from the list. Keep the password safe: without it a backup cannot be restored.
 
 </details>
 
