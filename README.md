@@ -1,60 +1,40 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="SovereignFi. Own your money. Private, local-first personal finance." src="assets/hero-light.svg" width="960">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="SovereignFi. Own your money. Private, local-first personal finance." src="assets/hero-light.svg" width="960"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/chips-dark.svg">
-  <img alt="Platforms: Android, Wear OS, iPhone, Mac, Web and Windows" src="assets/chips-light.svg" height="40">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips-dark.svg"><img alt="Platforms: Android, Wear OS, iPhone, Mac, Web and Windows" src="assets/chips-light.svg" height="40"></picture>
 
 </div>
 
-## What is SovereignFi?
+SovereignFi is a personal finance app that keeps your money data on your own device. Track accounts, cards, budgets, goals, subscriptions, trips and shared group expenses in one place. Gmail statements are read on your phone and are never sent to an AI service or a server. Cloud sync is optional and part of Pro. This is an early beta, so expect a few rough edges while we fix them.
 
-SovereignFi is a personal finance app that keeps your money data on your own device. Track accounts, cards, budgets, goals, subscriptions, trips and shared group expenses in one place. Gmail statements are read on your phone and are never sent to an AI service or a server. Cloud sync is optional and part of Pro. It is an early beta, so expect rough edges while we fix them.
-
-## Get it
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-get-dark.svg"><img alt="Get it" src="assets/banner-get-light.svg" width="960"></picture></h3>
 
 <div align="center">
 <a href="https://github.com/sovereign-fintracker/SovereignFi-releases/releases/latest">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/get-app-dark.svg">
-  <img alt="Get the app. Download the latest Android APK from GitHub Releases." src="assets/get-app-light.svg" width="960">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/get-app-dark.svg"><img alt="Get the app. Download the latest Android APK from GitHub Releases." src="assets/get-app-light.svg" width="960"></picture>
 </a>
 </div>
 
-Every release lists its files under **Assets**. The newest build is always at the top of [Releases](https://github.com/sovereign-fintracker/SovereignFi-releases/releases).
+<br>
 
-<details open>
-<summary><b>Android</b> (Android 7.0 or newer)</summary>
+**Android** (Android 7.0 or newer). The newest build is always at the top of [Releases](https://github.com/sovereign-fintracker/SovereignFi-releases/releases); look under **Assets** for the `SovereignFi-beta-<version>-<code>.apk` file.
 
-1. Open [the latest release](https://github.com/sovereign-fintracker/SovereignFi-releases/releases/latest) on your phone and download the `SovereignFi-beta-<version>-<code>.apk` file.
-2. Open the file. If Android asks, allow your browser or file manager to **Install unknown apps**.
-3. Tap **Install**.
-4. Later, the app tells you when a newer version is published: tap **Update** in the **Update available** sheet, then **Install**. Updates install over the current app and keep your data.
-
-</details>
-
-<details>
-<summary><b>Wear OS</b></summary>
-
-The watch app is not attached to a release yet, so it is not a one-tap install. When a watch APK is published, the steps are:
-
-1. Pair the watch with your phone using the watch maker's app and keep Bluetooth on.
-2. On the watch, tap **Build number** 7 times (Settings, About, Software), then turn on **ADB debugging** and **Wireless debugging** in Developer options. Keep the watch and your computer on the same Wi-Fi.
-3. On your computer: `adb pair <watch-ip>:<pairing-port>` (enter the code the watch shows), then `adb connect <watch-ip>:<port>`.
-4. Install the APK: `adb -s <watch-ip>:<port> install -r <watch-apk>.apk`.
-
-The watch app and the phone app must be signed with the same key to pair.
-
-</details>
+<table>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-android-1-dark.svg"><img alt="Step 1 of installing on Android" src="assets/step-android-1-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-android-2-dark.svg"><img alt="Step 2 of installing on Android" src="assets/step-android-2-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-android-3-dark.svg"><img alt="Step 3 of installing on Android" src="assets/step-android-3-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-android-4-dark.svg"><img alt="Step 4 of installing on Android" src="assets/step-android-4-light.svg" width="460"></picture></td>
+</tr>
+</table>
 
 <details>
 <summary><b>iPhone and Mac</b></summary>
+
+<br>
 
 **iPhone** (iOS 27 or newer). The build is unsigned, so you sign it yourself with your own Apple ID. No paid developer account is needed.
 
@@ -70,11 +50,40 @@ The watch app and the phone app must be signed with the same key to pair.
 <details>
 <summary><b>Web and Windows</b></summary>
 
+<br>
+
 Web and Windows clients are in development and are not published as downloads yet. For news, the privacy policy and the terms, see the [SovereignFi website](https://project-61c019b5-240a-447f-bcd.web.app).
 
 </details>
 
-## Features
+<br>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-new-dark.svg"><img alt="What's new in beta-1.0.6" src="assets/banner-new-light.svg" width="960"></picture></h3>
+
+beta-1.0.6 is the next release and is not published yet. This is what is in it so far.
+
+<table>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-1-dark.svg"><img alt="New: Credit Health, now a page in the Accounts summary pager" src="assets/new-1-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-2-dark.svg"><img alt="New: one donut chart shared by Accounts and History" src="assets/new-2-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-3-dark.svg"><img alt="New: custom tabs in Personalization" src="assets/new-3-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-4-dark.svg"><img alt="New: real card artwork with 22 issuer styles" src="assets/new-4-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-5-dark.svg"><img alt="New: redesigned Add Account sheet with card scan" src="assets/new-5-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-6-dark.svg"><img alt="New: Wear OS Budgets and Bills glances" src="assets/new-6-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-7-dark.svg"><img alt="Fix: AI chat message box no longer hidden by the keyboard" src="assets/new-7-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/new-8-dark.svg"><img alt="Fix: bank SMS and notification detection" src="assets/new-8-light.svg" width="460"></picture></td>
+</tr>
+</table>
+
+<br>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-features-dark.svg"><img alt="Features" src="assets/banner-features-light.svg" width="960"></picture></h3>
 
 <table>
 <tr>
@@ -99,51 +108,151 @@ Web and Windows clients are in development and are not published as downloads ye
 </tr>
 </table>
 
-## Screenshots
-
 <!--
-Screenshots are not added yet. When they are, put the image files in assets/ and list them here with alt text, width 240.
+Screenshots are not added yet. When they exist, add a "Screenshots" section here with the
+image files in assets/ (relative links, alt text on each, width 240).
 -->
 
-Screenshots are coming soon.
+<br>
 
-## Privacy and security
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-privacy-dark.svg"><img alt="Privacy and security" src="assets/banner-privacy-light.svg" width="960"></picture></h3>
 
-- **On-device processing.** Gmail statements are read on your device and are never sent to any AI service or server.
-- **Encrypted backups.** Backups to a phone folder, Google Drive or Telegram are encrypted with a backup password you choose. Without the password there is no backup.
-- **Sensitive fields.** Backup logs and the History page hide secrets such as passwords, PINs, CVVs and card numbers.
-- **You are in control.** Cloud sync is optional (Pro). Free accounts keep everything on the device.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**On-device processing**<br>
+Gmail statements are read on your device and are never sent to any AI service or server.
+
+</td>
+<td width="50%" valign="top">
+
+**Encrypted backups**<br>
+Backups to a phone folder, Google Drive or Telegram are encrypted with a backup password you choose. No password, no backup.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Secrets stay hidden**<br>
+Backup logs and the History page redact passwords, PINs, CVVs and card numbers.
+
+</td>
+<td width="50%" valign="top">
+
+**You stay in control**<br>
+Cloud sync is optional (Pro). Free accounts keep everything on the device.
+
+</td>
+</tr>
+</table>
 
 Read the full [Privacy Policy](https://project-61c019b5-240a-447f-bcd.firebaseapp.com/privacy) and [Terms of Service](https://project-61c019b5-240a-447f-bcd.firebaseapp.com/terms).
 
-## What's new in beta-1.0.6
+<br>
 
-beta-1.0.6 is the next release and is not published yet. This is what is in it so far:
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-wear-dark.svg"><img alt="Wear OS" src="assets/banner-wear-light.svg" width="960"></picture></h3>
 
-- **Accounts page:** Credit Health is now a page in the summary pager, the Accounts chart is the same donut as the History page, and tabs can be customised in Personalization (icons, labels, scrollable or fixed).
-- **Real card visuals:** card accounts show realistic card artwork (22 issuer styles) above the list.
-- **Add Account sheet:** redesigned with a live card preview, and you can scan a card to fill it in (the CVV is never scanned).
-- **Fixes:** the AI chat message box is no longer hidden by the keyboard, the account avatar on the Add Transaction sheet is centred, and bank SMS and notification detection works again.
-- **Wear OS:** Budgets and Bills glances and an optional account chooser.
+The watch app is not attached to a release yet, so it is not a one-tap install. When a watch APK is published, these are the steps. The watch app and the phone app must be signed with the same key to pair.
 
-Details for earlier versions are on each [release page](https://github.com/sovereign-fintracker/SovereignFi-releases/releases).
+<table>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-wear-1-dark.svg"><img alt="Step 1 of installing on Wear OS" src="assets/step-wear-1-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-wear-2-dark.svg"><img alt="Step 2 of installing on Wear OS" src="assets/step-wear-2-light.svg" width="460"></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-wear-3-dark.svg"><img alt="Step 3 of installing on Wear OS" src="assets/step-wear-3-light.svg" width="460"></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-wear-4-dark.svg"><img alt="Step 4 of installing on Wear OS" src="assets/step-wear-4-light.svg" width="460"></picture></td>
+</tr>
+</table>
 
-## What's next
+<br>
 
-Ideas on the way: say-it voice and text actions, a server-checked Pro entitlement, better large-screen layouts and a Linux client study. Nothing here has a date.
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-req-dark.svg"><img alt="Requirements" src="assets/banner-req-light.svg" width="960"></picture></h3>
 
-## Requirements
+<table>
+<tr><th align="left">Platform</th><th align="left">Minimum</th><th align="left">Format</th><th align="left">Signing</th></tr>
+<tr><td><b>Android</b></td><td>Android 7.0</td><td><code>.apk</code></td><td>Signed</td></tr>
+<tr><td><b>iPhone</b></td><td>iOS 27</td><td><code>.ipa</code></td><td>Unsigned, sign with your Apple ID</td></tr>
+<tr><td><b>Mac</b></td><td>macOS 26</td><td><code>.dmg</code></td><td>Ad-hoc, not notarized</td></tr>
+<tr><td><b>Wear OS</b></td><td>Wear OS 3 or newer (API 30)</td><td><code>.apk</code></td><td>Same key as the phone app</td></tr>
+</table>
 
-| Platform | Minimum | Format | Signing |
-| --- | --- | --- | --- |
-| Android | Android 7.0 | `.apk` | Signed |
-| iPhone | iOS 27 | `.ipa` | Unsigned, sign with your Apple ID |
-| Mac | macOS 26 | `.dmg` | Ad-hoc, not notarized |
+<br>
 
-## Support
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-faq-dark.svg"><img alt="FAQ" src="assets/banner-faq-light.svg" width="960"></picture></h3>
 
-Questions, bugs or feedback: [support@sovereignfi.com](mailto:support@sovereignfi.com).
+<details>
+<summary><b>What does "on-device processing" mean?</b></summary>
+
+<br>
+
+Your Gmail statements are read and parsed on your phone. They are not uploaded to an AI service or to a SovereignFi server. Your transactions are stored in a local database on the device.
+
+</details>
+
+<details>
+<summary><b>Do I need Gmail?</b></summary>
+
+<br>
+
+No. Importing statements from Gmail is optional. You can add transactions by hand, or turn on bank SMS and notification detection.
+
+</details>
+
+<details>
+<summary><b>How do I update the app?</b></summary>
+
+<br>
+
+When a newer version is published, the app shows an **Update available** sheet when you open it. Tap **Update**, then **Install** on the Android prompt. The update installs over the current app and keeps your data. You can also download the newest APK from [Releases](https://github.com/sovereign-fintracker/SovereignFi-releases/releases) and install it yourself.
+
+</details>
+
+<details>
+<summary><b>How do I back up my data?</b></summary>
+
+<br>
+
+Open **Settings, Backups and Recovery**. Choose where backups go (a folder on your phone, Google Drive or Telegram), set a backup password, and choose how often to back up and how many to keep. You can also back up on demand. Restore, share or delete any backup from the list in the same screen. Keep the password safe: without it a backup cannot be restored.
+
+</details>
+
+<details>
+<summary><b>How do I uninstall?</b></summary>
+
+<br>
+
+Uninstall it like any Android app (long-press the icon, then **Uninstall**). Data stored only on the device is removed with the app, so take a backup first. Backups saved to a phone folder you chose, or to Drive or Telegram, are not deleted by uninstalling.
+
+</details>
+
+<details>
+<summary><b>How do I install the Wear OS app?</b></summary>
+
+<br>
+
+See the Wear OS section above. It is a sideload over Wi-Fi debugging for now, and the phone app must already be installed and signed with the same key.
+
+</details>
+
+<br>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-next-dark.svg"><img alt="What's next" src="assets/banner-next-light.svg" width="960"></picture></h3>
+
+Ideas on the way: say-it voice and text actions, a server-checked Pro entitlement, better large-screen layouts and a Linux client study. None of these has a date.
+
+<br>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-support-dark.svg"><img alt="Support" src="assets/banner-support-light.svg" width="960"></picture></h3>
+
+Write to [support@sovereignfi.com](mailto:support@sovereignfi.com). Include your app version and, for a bug, what you were doing when it happened.
 
 <div align="center">
-<sub>SovereignFi. Own your money.</sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img alt="SovereignFi. Own your money. support@sovereignfi.com" src="assets/footer-light.svg" width="960"></picture>
+
+<sub><a href="mailto:support@sovereignfi.com">Support</a> | <a href="https://project-61c019b5-240a-447f-bcd.firebaseapp.com/privacy">Privacy Policy</a> | <a href="https://project-61c019b5-240a-447f-bcd.firebaseapp.com/terms">Terms of Service</a> | <a href="https://project-61c019b5-240a-447f-bcd.web.app">Website</a></sub>
+
 </div>
