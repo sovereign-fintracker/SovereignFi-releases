@@ -173,7 +173,7 @@ Read the full [Privacy Policy](https://project-61c019b5-240a-447f-bcd.firebaseap
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-wear-dark.svg"><img alt="Wear OS" src="assets/banner-wear-light.svg" width="960"></picture></h3>
 
-The watch app is not attached to a release yet, so it is not a one-tap install. When a watch APK is published, these are the steps. The watch app and the phone app must be signed with the same key to pair.
+The watch app is a separate download: get **SovereignFi-wear-beta-1.0.6-7.apk** from the [Wear OS release](https://github.com/sovereign-fintracker/SovereignFi-releases/releases/tag/wear-beta-1.0.6) (it is kept off the main release so the phone updater never picks it up). It is a sideload, not a one-tap install, and the watch app and the phone app are signed with the same key so they can pair.
 
 <table>
 <tr>
